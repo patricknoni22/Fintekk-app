@@ -1,24 +1,22 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&display=swap');
-@media (prefers-color-scheme: dark) {
-    body {
-        background-color: black;
-        color: white;
-    }
 
-}
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-            font-family: "Georama", sans-serif;
-            font-optical-sizing: auto;
-            font-weight: 500;
-            font-style: normal;
-           
-        
+    font-family: "Georama", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+
+
 }
-.logo{
+
+body {
+    background-color: #fff;
+}
+
+.logo {
     color: #2e5cff;
 }
 
@@ -104,8 +102,8 @@
 }
 
 .sec1-2 {
-    color:#172E80;
-   
+    color: #172E80;
+
     margin: 40px 20px;
     font-size: 40px;
     width: 40%;
@@ -129,8 +127,8 @@
     border-radius: 10px;
     border: none;
     color: #fff;
-        background-color: #2e5cff;
-         
+    background-color: #2e5cff;
+
     width: 200px;
 }
 
@@ -147,7 +145,8 @@
     width: 200px;
     height: 200px;
 }
-#sec1img{
+
+#sec1img {
     width: 600px;
 }
 
@@ -160,10 +159,12 @@
     margin: 30px;
 
 }
- .sec2-1 {
+
+.sec2-1 {
     display: none;
- }
- /* .sec2desk{
+}
+
+/* .sec2desk{
     background-color: red;
     width: 100%;
     display: flex;
@@ -192,7 +193,8 @@
     padding: 10px;
     width: 55%;
 }
-.bl-10{
+
+.bl-10 {
     color: #2e5cff;
 }
 
@@ -250,12 +252,13 @@
     color: #2e5cff;
     text-decoration: none;
 }
-        .Read {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-        }
+
+.Read {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
 
 /* section 4 */
 
@@ -265,12 +268,15 @@
     justify-content: space-evenly;
     margin-top: 100px;
 }
-.read a{
+
+.read a {
     color: #2e5cff;
 }
-.sec4-img img{
+
+.sec4-img img {
     height: 670px;
 }
+
 .sec4-txt {
     text-align: center;
     width: 310px;
@@ -550,7 +556,7 @@ footer {
     color: #2e5cff;
 }
 
-.foot-link h4 {
+.foot-link .h4 {
     color: #172e80;
 }
 
@@ -558,6 +564,7 @@ footer {
     background-color: #172e80;
     color: #fff;
 }
+
 .copy {
     color: #172e80;
     display: flex;
@@ -570,19 +577,18 @@ footer {
 .copy p {
     margin: 30px auto;
 }
-.terms{
-        color: #172e80;
+
+.terms {
+    color: #172e80;
 }
-  .mobile {
-      display: none;
-  }
-  .desk{
+
+.mobile {
+    display: none;
+}
+
+.desk {
     display: flex;
-        align-items: center;
-        gap:150px;
-        justify-content: space-evenly;
-  }
-
-
-
-
+    align-items: center;
+    gap: 150px;
+    justify-content: space-evenly;
+}

@@ -1,6 +1,8 @@
 @media (max-width: 600px) {
 
-
+ body{
+    background-color: #fff;
+ }
     /* menu start */
     /* Show hamburger */
     .menu-icon {
@@ -505,9 +507,9 @@
         color: #2e5cff;
     }
 
-    .foot-link h4 {
-        color: #172E80;
-    }
+        .foot-link .h4 {
+            color: #172e80;
+        }
 
     .foot-link ul li:hover {
         background-color: #2e5cff;
